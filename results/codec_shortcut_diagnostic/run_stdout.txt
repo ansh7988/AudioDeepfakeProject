@@ -1,0 +1,42 @@
+REAL A47.m4a        original=0.332 mp3_24k_48kbps=0.335 opus_48k_18kbps=0.348 aac_44k_128kbps=0.331
+REAL A48.m4a        original=0.165 mp3_24k_48kbps=0.167 opus_48k_18kbps=0.193 aac_44k_128kbps=0.168
+REAL A55.m4a        original=0.176 mp3_24k_48kbps=0.182 opus_48k_18kbps=0.215 aac_44k_128kbps=0.176
+REAL A57.m4a        original=0.201 mp3_24k_48kbps=0.207 opus_48k_18kbps=0.186 aac_44k_128kbps=0.201
+REAL A58.m4a        original=0.120 mp3_24k_48kbps=0.116 opus_48k_18kbps=0.140 aac_44k_128kbps=0.122
+REAL Real01.ogg     original=0.034 mp3_24k_48kbps=0.034 opus_48k_18kbps=0.038 aac_44k_128kbps=0.033
+REAL Real12.ogg     original=0.093 mp3_24k_48kbps=0.090 opus_48k_18kbps=0.094 aac_44k_128kbps=0.096
+REAL Real15.ogg     original=0.149 mp3_24k_48kbps=0.143 opus_48k_18kbps=0.154 aac_44k_128kbps=0.158
+REAL Real19.ogg     original=0.169 mp3_24k_48kbps=0.175 opus_48k_18kbps=0.175 aac_44k_128kbps=0.164
+REAL Real38.ogg     original=0.110 mp3_24k_48kbps=0.104 opus_48k_18kbps=0.101 aac_44k_128kbps=0.113
+REAL Real53.ogg     original=0.197 mp3_24k_48kbps=0.196 opus_48k_18kbps=0.199 aac_44k_128kbps=0.198
+REAL Real59.ogg     original=0.102 mp3_24k_48kbps=0.105 opus_48k_18kbps=0.106 aac_44k_128kbps=0.108
+REAL Real65.ogg     original=0.238 mp3_24k_48kbps=0.236 opus_48k_18kbps=0.238 aac_44k_128kbps=0.237
+REAL Real67.ogg     original=0.165 mp3_24k_48kbps=0.164 opus_48k_18kbps=0.175 aac_44k_128kbps=0.165
+REAL Real74.m4a     original=0.191 mp3_24k_48kbps=0.195 opus_48k_18kbps=0.219 aac_44k_128kbps=0.193
+FAKE Fake09.mp3     original=0.968 mp3_24k_48kbps=0.966 opus_48k_18kbps=0.966 aac_44k_128kbps=0.969
+FAKE Fake18.mp3     original=0.932 mp3_24k_48kbps=0.933 opus_48k_18kbps=0.923 aac_44k_128kbps=0.932
+FAKE Fake19.mp3     original=0.917 mp3_24k_48kbps=0.920 opus_48k_18kbps=0.908 aac_44k_128kbps=0.917
+FAKE Fake28.mp3     original=0.896 mp3_24k_48kbps=0.889 opus_48k_18kbps=0.857 aac_44k_128kbps=0.895
+FAKE Fake34.mp3     original=0.962 mp3_24k_48kbps=0.961 opus_48k_18kbps=0.962 aac_44k_128kbps=0.962
+FAKE Fake35.mp3     original=0.995 mp3_24k_48kbps=0.995 opus_48k_18kbps=0.996 aac_44k_128kbps=0.995
+FAKE Fake41.mp3     original=0.975 mp3_24k_48kbps=0.977 opus_48k_18kbps=0.957 aac_44k_128kbps=0.975
+FAKE Fake51.mp3     original=0.984 mp3_24k_48kbps=0.985 opus_48k_18kbps=0.981 aac_44k_128kbps=0.984
+FAKE Fake52.mp3     original=0.899 mp3_24k_48kbps=0.898 opus_48k_18kbps=0.875 aac_44k_128kbps=0.899
+FAKE Fake59.mp3     original=0.918 mp3_24k_48kbps=0.918 opus_48k_18kbps=0.916 aac_44k_128kbps=0.918
+FAKE Fake64.mp3     original=0.907 mp3_24k_48kbps=0.909 opus_48k_18kbps=0.897 aac_44k_128kbps=0.907
+FAKE Fake73.mp3     original=0.907 mp3_24k_48kbps=0.909 opus_48k_18kbps=0.913 aac_44k_128kbps=0.907
+FAKE Fake83.mp3     original=0.847 mp3_24k_48kbps=0.847 opus_48k_18kbps=0.790 aac_44k_128kbps=0.847
+FAKE Fake84.mp3     original=0.843 mp3_24k_48kbps=0.841 opus_48k_18kbps=0.835 aac_44k_128kbps=0.843
+FAKE Fake90.mp3     original=0.972 mp3_24k_48kbps=0.970 opus_48k_18kbps=0.980 aac_44k_128kbps=0.972
+
+       condition  n  mean_acc  mean_auc  mean_real_called_fake  mean_fake_called_real  top3_acc  top3_auc  top3_real_called_fake  top3_fake_called_real  top5_acc  top5_auc  top5_real_called_fake  top5_fake_called_real  mean_p_fake_REAL  mean_p_fake_FAKE
+       original 30    0.9667       1.0                      1                      0    0.9333       1.0                      2                      0    1.0000       1.0                      0                      0            0.1628            0.9281
+ mp3_24k_48kbps 30    0.9667       1.0                      1                      0    0.9333       1.0                      2                      0    1.0000       1.0                      0                      0            0.1633            0.9278
+opus_48k_18kbps 30    0.9667       1.0                      1                      0    0.8667       1.0                      4                      0    0.9667       1.0                      1                      0            0.1720            0.9169
+aac_44k_128kbps 30    0.9667       1.0                      1                      0    0.9333       1.0                      2                      0    1.0000       1.0                      0                      0            0.1642            0.9281
+
+Mean change in P(fake) [mean aggregation] vs original:
+condition  delta_mp3_24k_48kbps  delta_opus_48k_18kbps  delta_aac_44k_128kbps
+label                                                                        
+REAL                     0.0005                 0.0092                 0.0014
+FAKE                    -0.0003                -0.0111                 0.0001

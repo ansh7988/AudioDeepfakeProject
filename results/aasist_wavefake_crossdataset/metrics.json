@@ -1,0 +1,37 @@
+{
+  "model": "AASIST official checkpoint (ASVspoof2019 LA)",
+  "evaluation_type": "pretrained cross-dataset evaluation on WaveFake",
+  "test_csv": "E:\\AudioDeepfakeProject\\results\\test.csv",
+  "checkpoint": "E:\\AudioDeepfakeProject\\AASIST\\AASIST.pth",
+  "sample_rate_hz": 16000,
+  "input_samples": 64600,
+  "audio_preprocessing": "mono; official AASIST repeat-short / truncate-long preprocessing",
+  "label_convention": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "score_convention": "P(FAKE) = softmax(logits)[class 0]",
+  "decision_threshold": 0.5,
+  "n_samples": 600,
+  "n_real": 300,
+  "n_fake": 300,
+  "accuracy": 0.49166666666666664,
+  "precision_fake": 0.4940047961630695,
+  "recall_fake": 0.6866666666666666,
+  "f1_fake": 0.5746164574616457,
+  "roc_auc_fake": 0.4974888888888889,
+  "confusion_matrix_labels": [
+    "REAL",
+    "FAKE"
+  ],
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      89,
+      211
+    ],
+    [
+      94,
+      206
+    ]
+  ]
+}

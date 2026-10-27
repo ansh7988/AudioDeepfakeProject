@@ -1,0 +1,3 @@
+filename,label,speaker_id,generator,clone_target_speaker,device_or_source,notes
+S2_REAL_001.ogg,REAL,S2,-,-,phone mic,
+S2_FAKE_001.mp3,FAKE,S2,<tool name>,S2,-,

@@ -1,0 +1,20 @@
+{
+  "purpose": "Codec / file-format shortcut diagnostic for the final E4 + GAN model.\n\nIn external_final every FAKE file is MP3 (24 kHz, mono, 48 kbps) and every\nREAL file is Opus-in-OGG (48 kHz) or AAC-in-M4A (44.1 kHz). A detector could\ntherefore separate the classes by codec artifacts instead of synthesis\nartifacts. This script re-encodes the untouched 30-recording external test set\ninto each class's codec profile and re-scores every version with the same\ncheckpoint, loader, chunking, aggregation and FIXED thresholds as\nsrc/evaluate_topk_final.py. Inference only: no training, no threshold choice.\n\nReading the result:\n  * REAL -> fake MP3 profile vs REAL -> its own profile (re-encode control):\n    a large rise in P(fake) only for the MP3 profile means the codec drives\n    the decision.\n  * FAKE -> Opus / AAC profile vs FAKE -> MP3 (re-encode control): a large\n    drop in P(fake) means the same thing in the other direction.",
+  "checkpoint": "E:\\AudioDeepfakeProject\\checkpoints\\best_e4_gan_final_v2.pt",
+  "checkpoint_md5": "2982f7c147b8f3dcb9a9c7952995bf48",
+  "test_dir": "E:\\AudioDeepfakeProject\\external_final_split\\test",
+  "n_recordings": 30,
+  "thresholds_fixed": {
+    "mean": 0.26,
+    "top3": 0.41,
+    "top5": 0.41
+  },
+  "encoder_profiles": {
+    "mp3_24k_48kbps": "-c:a libmp3lame -ar 24000 -ac 1 -b:a 48k",
+    "opus_48k_18kbps": "-c:a libopus -ar 48000 -ac 1 -b:a 18k",
+    "aac_44k_128kbps": "-c:a aac -ar 44100 -ac 1 -b:a 128k"
+  },
+  "ffmpeg_version": "ffmpeg version n8.1.2-30-g45f1910444-20260722 Copyright (c) 2000-2026 the FFmpeg developers",
+  "torch": "2.6.0+cu124",
+  "torchaudio": "2.6.0+cu124"
+}
