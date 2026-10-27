@@ -1,0 +1,81 @@
+id,label,path,loader,n_chunks,p_mean,p_top3,p_top5,pred_mean,pred_top3,pred_top5
+S2_REAL_001,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 1.m4a,ffmpeg_fallback,7,0.2370041087269783,0.41659656167030334,0.30255161970853806,0,1,0
+S2_REAL_002,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 2 .m4a,ffmpeg_fallback,7,0.4591017325541803,0.8980791370073954,0.6160400152206421,1,1,1
+S2_REAL_003,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 3 .m4a,ffmpeg_fallback,8,0.653675876557827,0.8373764952023824,0.7387973546981812,1,1,1
+S2_REAL_004,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 4 .m4a,ffmpeg_fallback,5,0.1647413143888116,0.2568073235452175,0.1647413143888116,0,0,0
+S2_REAL_005,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 5.m4a,ffmpeg_fallback,8,0.3879759144037962,0.6639031370480856,0.5615757286548615,1,1,1
+S2_REAL_006,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 6 .m4a,ffmpeg_fallback,6,0.38701386998097104,0.6269687612851461,0.4385954350233078,1,1,1
+S2_REAL_007,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 7.m4a,ffmpeg_fallback,6,0.71617424984773,0.9229024847348531,0.794690078496933,1,1,1
+S2_REAL_008,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 8.m4a,ffmpeg_fallback,7,0.5830662406182715,0.9348221818606058,0.8030099749565125,1,1,1
+S2_REAL_009,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 9 .m4a,ffmpeg_fallback,6,0.4076639711856842,0.5372944672902426,0.4511030614376068,1,1,1
+S2_REAL_010,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 10 .m4a,ffmpeg_fallback,6,0.45710953200856846,0.8045771320660909,0.5412000596523285,1,1,1
+S2_REAL_011,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 11.m4a,ffmpeg_fallback,5,0.06792706111446023,0.09725991388161977,0.06792706111446023,0,0,0
+S2_REAL_012,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 12 .m4a,ffmpeg_fallback,6,0.5984065867960453,0.8089611530303955,0.6964343607425689,1,1,1
+S2_REAL_013,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 13 .m4a,ffmpeg_fallback,6,0.21383039730911454,0.3932536741097768,0.2552468590438366,0,0,0
+S2_REAL_014,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 14 .m4a,ffmpeg_fallback,6,0.2917715460062027,0.48033141096433,0.34539214670658114,1,1,0
+S2_REAL_015,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 15.m4a,ffmpeg_fallback,6,0.45659917887921136,0.7096847097078959,0.5463100090622902,1,1,1
+S2_REAL_016,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 16.m4a,ffmpeg_fallback,6,0.3154632051785787,0.4985422690709432,0.3724777936935425,1,1,0
+S2_REAL_017,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 17 .m4a,ffmpeg_fallback,6,0.20575814756254354,0.3645733992258708,0.24056586250662804,0,0,0
+S2_REAL_018,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 18.m4a,ffmpeg_fallback,6,0.3055752852233127,0.5382394790649414,0.36652836985886095,1,1,0
+S2_REAL_019,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 19.m4a,ffmpeg_fallback,6,0.6361790976176659,0.8770828048388163,0.7611005127429962,1,1,1
+S2_REAL_020,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 20.m4a,ffmpeg_fallback,6,0.32482918972770375,0.5005074640115103,0.37421844303607943,1,1,0
+S2_REAL_021,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 21.m4a,ffmpeg_fallback,5,0.6203108906745911,0.7047204772631327,0.6203108906745911,1,1,1
+S2_REAL_022,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 22.m4a,ffmpeg_fallback,6,0.28291101722667616,0.5021386444568634,0.3362096413969994,1,1,0
+S2_REAL_023,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 23 .m4a,ffmpeg_fallback,6,0.6996168295542399,0.9150925676027933,0.7754484653472901,1,1,1
+S2_REAL_024,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 24 .m4a,ffmpeg_fallback,6,0.5786688107376298,0.908292313416799,0.6925591111183167,1,1,1
+S2_REAL_025,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 25 .m4a,ffmpeg_fallback,8,0.2234766932670027,0.4035479823748271,0.3233899027109146,0,0,0
+S2_REAL_026,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 26 .m4a,ffmpeg_fallback,8,0.32140293810516596,0.6210168600082397,0.4924822986125946,1,1,1
+S2_REAL_027,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 27.m4a,ffmpeg_fallback,7,0.2643133958003351,0.5110008418560028,0.3598604634404182,1,1,0
+S2_REAL_028,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 28 .m4a,ffmpeg_fallback,6,0.6245958283543587,0.8382730881373087,0.7245449841022491,1,1,1
+S2_REAL_029,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 29.m4a,ffmpeg_fallback,6,0.3521518738319476,0.5226218005021414,0.4113994359970093,1,1,1
+S2_REAL_030,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 30 .m4a,ffmpeg_fallback,7,0.33616101049951147,0.6364485422770182,0.44408629536628724,1,1,1
+S2_REAL_031,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 31 .m4a,ffmpeg_fallback,7,0.605965366853135,0.8550689220428467,0.7613330245018005,1,1,1
+S2_REAL_032,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 32 .m4a,ffmpeg_fallback,6,0.2890941713315745,0.5291860004266103,0.3452646881341934,1,1,0
+S2_REAL_033,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 33.m4a,ffmpeg_fallback,6,0.5738747703532378,0.9150006969769796,0.6847796685993671,1,1,1
+S2_REAL_034,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 34 .m4a,ffmpeg_fallback,6,0.4202218096082409,0.7943108677864075,0.502270695567131,1,1,1
+S2_REAL_035,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 35 .m4a,ffmpeg_fallback,6,0.23221798737843832,0.35806222756703693,0.26282006949186326,0,0,0
+S2_REAL_036,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 36.m4a,ffmpeg_fallback,6,0.6167823833723863,0.8488635619481405,0.7219710350036621,1,1,1
+S2_REAL_037,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 37 .m4a,ffmpeg_fallback,6,0.451750997453928,0.7854974865913391,0.5211396604776383,1,1,1
+S2_REAL_038,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 38.m4a,ffmpeg_fallback,6,0.2732475553639233,0.4237002531687419,0.32502247095108033,1,1,0
+S2_REAL_039,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 39.m4a,ffmpeg_fallback,6,0.19354162955035767,0.327739621202151,0.227193883061409,0,0,0
+S2_REAL_040,0,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 40 .m4a,ffmpeg_fallback,7,0.6087322389440877,0.9776810606320699,0.8131730169057846,1,1,1
+S2_FAKE_001,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 1 Fake_.mp3,torchaudio,7,0.37709951400756836,0.5979036291440328,0.49425322711467745,1,1,1
+S2_FAKE_002,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 2 Fake_.mp3,torchaudio,5,0.2550832755863667,0.33065636952718097,0.2550832755863667,0,0,0
+S2_FAKE_003,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 3 Fake_.mp3,torchaudio,4,0.5935930013656616,0.7078287998835245,0.5935930013656616,1,1,1
+S2_FAKE_004,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 4 fake.mp3,torchaudio,5,0.13772634640336037,0.18980730573336282,0.13772634640336037,0,0,0
+S2_FAKE_005,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 5 fake.mp3,torchaudio,5,0.27479243874549864,0.3791760057210922,0.27479243874549864,1,0,0
+S2_FAKE_006,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 6 fake_.mp3,torchaudio,5,0.5334751069545746,0.6060834527015686,0.5334751069545746,1,1,1
+S2_FAKE_007,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 7 Fake.mp3,torchaudio,5,0.1862104132771492,0.24821209410826364,0.1862104132771492,0,0,0
+S2_FAKE_008,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 8 Fake_.mp3,torchaudio,5,0.1666351869702339,0.2063918113708496,0.1666351869702339,0,0,0
+S2_FAKE_009,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 9 Fake_.mp3,torchaudio,5,0.4115797936916351,0.4796793858210246,0.4115797936916351,1,1,1
+S2_FAKE_010,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 10 fake_.mp3,torchaudio,4,0.31457366049289703,0.3622608929872513,0.31457366049289703,1,0,0
+S2_FAKE_011,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 11 Fake_.mp3,torchaudio,4,0.5337066426873207,0.5712335407733917,0.5337066426873207,1,1,1
+S2_FAKE_012,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 12 Fake_.mp3,torchaudio,3,0.23920126259326935,0.23920126259326935,0.23920126259326935,0,0,0
+S2_FAKE_013,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 13 fake_.mp3,torchaudio,4,0.4083280935883522,0.4950486421585083,0.4083280935883522,1,1,0
+S2_FAKE_014,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 14 Fake.mp3,torchaudio,5,0.20952974036335945,0.3021177550156911,0.20952974036335945,0,0,0
+S2_FAKE_015,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 15 Fake_.mp3,torchaudio,4,0.7057666480541229,0.7691347201665243,0.7057666480541229,1,1,1
+S2_FAKE_016,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 16 fake_.mp3,torchaudio,3,0.4618372917175293,0.4618372917175293,0.4618372917175293,1,1,1
+S2_FAKE_017,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 17 Fake_.mp3,torchaudio,6,0.2631286606192589,0.3525906999905904,0.2854146033525467,1,0,0
+S2_FAKE_018,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 18 Fake_.mp3,torchaudio,5,0.20337779447436333,0.2640778422355652,0.20337779447436333,0,0,0
+S2_FAKE_019,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 19 Fake_.mp3,torchaudio,6,0.2355064945295453,0.43910277883211773,0.2802218873053789,0,1,0
+S2_FAKE_020,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 20 Fake_.mp3,torchaudio,5,0.4693580850958824,0.5701210896174113,0.4693580850958824,1,1,1
+S2_FAKE_021,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 21 Fake_.mp3,torchaudio,3,0.303128515680631,0.303128515680631,0.303128515680631,1,0,0
+S2_FAKE_022,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 22 Fake_.mp3,torchaudio,7,0.7202283569744655,0.8182250261306763,0.775742769241333,1,1,1
+S2_FAKE_023,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 23 Fake_.mp3,torchaudio,5,0.5860597193241119,0.7634847164154053,0.5860597193241119,1,1,1
+S2_FAKE_024,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 24 Fake_.mp3,torchaudio,7,0.2861870601773262,0.3649840255578359,0.3317291259765625,1,0,0
+S2_FAKE_025,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 25 Fake_.mp3,torchaudio,7,0.45834605395793915,0.5984094440937042,0.5268427491188049,1,1,1
+S2_FAKE_026,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 26 Fake_.mp3,torchaudio,8,0.6506062634289265,0.8278883894284567,0.763382363319397,1,1,1
+S2_FAKE_027,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 27 Fake_.mp3,torchaudio,8,0.5867765210568905,0.7595640420913696,0.6789593815803527,1,1,1
+S2_FAKE_028,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 28 Fake_.mp3,torchaudio,5,0.8568267941474914,0.8986844817797343,0.8568267941474914,1,1,1
+S2_FAKE_029,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 29 Fake_.mp3,torchaudio,8,0.3363281451165676,0.46963828802108765,0.404343968629837,1,1,0
+S2_FAKE_030,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 30 Fake_.mp3,torchaudio,5,0.4887358367443085,0.5901442766189575,0.4887358367443085,1,1,1
+S2_FAKE_031,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 31 Fake.mp3,torchaudio,7,0.16110357961484364,0.30783580740292865,0.21088920459151267,0,0,0
+S2_FAKE_032,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 32 Fake_.mp3,torchaudio,6,0.4229297215739886,0.5348227918148041,0.4804904520511627,1,1,1
+S2_FAKE_033,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 33 Fake_.mp3,torchaudio,7,0.29595645304237095,0.5151727100213369,0.3793467327952385,1,1,0
+S2_FAKE_034,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 34 Fake.mp3,torchaudio,5,0.5188948929309845,0.6365574796994528,0.5188948929309845,1,1,1
+S2_FAKE_035,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 35 Fake_.mp3,torchaudio,6,0.5677276452382406,0.6654009024302164,0.5898209869861603,1,1,1
+S2_FAKE_036,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 36 Fake_.mp3,torchaudio,8,0.2862867936491966,0.41051211953163147,0.36739752888679506,1,1,0
+S2_FAKE_037,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\CLean 37 Fake_.mp3,torchaudio,8,0.13527717674151063,0.2585691064596176,0.19118950963020326,0,0,0
+S2_FAKE_038,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 38 Fake_.mp3,torchaudio,6,0.47378650804360706,0.602760394414266,0.5145374715328217,1,1,1
+S2_FAKE_039,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 39 Fake_.mp3,torchaudio,5,0.5118982851505279,0.7277058561642965,0.5118982851505279,1,1,1
+S2_FAKE_040,1,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 40 Fake.mp3,torchaudio,5,0.1784609206020832,0.2335993548234304,0.1784609206020832,0,0,0

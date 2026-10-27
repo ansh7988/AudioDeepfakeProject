@@ -1,0 +1,29 @@
+label           0   1
+speaker split        
+S1      test   15  15
+        train  65  65
+        val    13  13
+S2      test   15  15
+        train  20  20
+        val     5   5
+train chunks 1119 (fake 552), val chunks 226
+epoch 1 | train_loss 0.4176 | train_acc 0.8141 | val_loss 0.4862 | val_acc 0.8097 | val_precision 0.8941 | val_recall 0.6909 | val_f1 0.7795 | lr 0.0000
+  >>> best model saved (val F1 0.7795)
+epoch 2 | train_loss 0.3511 | train_acc 0.8400 | val_loss 0.4184 | val_acc 0.8097 | val_precision 0.9036 | val_recall 0.6818 | val_f1 0.7772 | lr 0.0000
+epoch 3 | train_loss 0.3173 | train_acc 0.8624 | val_loss 0.3646 | val_acc 0.8451 | val_precision 0.8866 | val_recall 0.7818 | val_f1 0.8309 | lr 0.0000
+  >>> best model saved (val F1 0.8309)
+epoch 4 | train_loss 0.2956 | train_acc 0.8767 | val_loss 0.3209 | val_acc 0.8761 | val_precision 0.9184 | val_recall 0.8182 | val_f1 0.8654 | lr 0.0000
+  >>> best model saved (val F1 0.8654)
+epoch 5 | train_loss 0.2642 | train_acc 0.8928 | val_loss 0.2968 | val_acc 0.8894 | val_precision 0.9208 | val_recall 0.8455 | val_f1 0.8815 | lr 0.0000
+  >>> best model saved (val F1 0.8815)
+epoch 6 | train_loss 0.2475 | train_acc 0.9035 | val_loss 0.2777 | val_acc 0.9115 | val_precision 0.9245 | val_recall 0.8909 | val_f1 0.9074 | lr 0.0000
+  >>> best model saved (val F1 0.9074)
+epoch 7 | train_loss 0.2620 | train_acc 0.8954 | val_loss 0.2798 | val_acc 0.9071 | val_precision 0.9495 | val_recall 0.8545 | val_f1 0.8995 | lr 0.0000
+epoch 8 | train_loss 0.2222 | train_acc 0.9151 | val_loss 0.2443 | val_acc 0.9292 | val_precision 0.9519 | val_recall 0.9000 | val_f1 0.9252 | lr 0.0000
+  >>> best model saved (val F1 0.9252)
+epoch 9 | train_loss 0.1989 | train_acc 0.9187 | val_loss 0.2408 | val_acc 0.9248 | val_precision 0.9515 | val_recall 0.8909 | val_f1 0.9202 | lr 0.0000
+epoch 10 | train_loss 0.2097 | train_acc 0.9240 | val_loss 0.2463 | val_acc 0.9204 | val_precision 0.9600 | val_recall 0.8727 | val_f1 0.9143 | lr 0.0000
+epoch 11 | train_loss 0.2000 | train_acc 0.9169 | val_loss 0.2470 | val_acc 0.9115 | val_precision 0.9592 | val_recall 0.8545 | val_f1 0.9038 | lr 0.0000
+epoch 12 | train_loss 0.2016 | train_acc 0.9223 | val_loss 0.2318 | val_acc 0.9159 | val_precision 0.9596 | val_recall 0.8636 | val_f1 0.9091 | lr 0.0000
+early stopping
+best val F1 0.9252; checkpoint E:\AudioDeepfakeProject\checkpoints\best_e4_gan_combined.pt

@@ -1,0 +1,267 @@
+recording_id,speaker,label,split,path
+S1_REAL_A45,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A45.m4a
+S1_REAL_A46,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A46.m4a
+S1_REAL_A49,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A49.m4a
+S1_REAL_A50,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A50.m4a
+S1_REAL_A51,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A51.m4a
+S1_REAL_A52,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A52.m4a
+S1_REAL_A53,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A53.m4a
+S1_REAL_A54,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A54.m4a
+S1_REAL_A56,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A56.m4a
+S1_REAL_A59,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A59.m4a
+S1_REAL_A60,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\A60.m4a
+S1_REAL_Real02,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real02.ogg
+S1_REAL_Real03,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real03.ogg
+S1_REAL_Real05,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real05.ogg
+S1_REAL_Real06,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real06.ogg
+S1_REAL_Real07,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real07.ogg
+S1_REAL_Real08,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real08.ogg
+S1_REAL_Real10,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real10.ogg
+S1_REAL_Real14,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real14.ogg
+S1_REAL_Real16,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real16.ogg
+S1_REAL_Real17,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real17.ogg
+S1_REAL_Real18,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real18.ogg
+S1_REAL_Real20,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real20.ogg
+S1_REAL_Real21,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real21.ogg
+S1_REAL_Real22,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real22.ogg
+S1_REAL_Real23,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real23.ogg
+S1_REAL_Real24,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real24.ogg
+S1_REAL_Real25,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real25.ogg
+S1_REAL_Real26,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real26.ogg
+S1_REAL_Real27,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real27.ogg
+S1_REAL_Real28,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real28.ogg
+S1_REAL_Real29,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real29.ogg
+S1_REAL_Real30,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real30.ogg
+S1_REAL_Real31,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real31.ogg
+S1_REAL_Real32,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real32.ogg
+S1_REAL_Real33,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real33.ogg
+S1_REAL_Real34,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real34.ogg
+S1_REAL_Real35,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real35.ogg
+S1_REAL_Real36,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real36.ogg
+S1_REAL_Real39,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real39.ogg
+S1_REAL_Real40,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real40.ogg
+S1_REAL_Real42,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real42.ogg
+S1_REAL_Real43,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real43.ogg
+S1_REAL_Real44,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real44.ogg
+S1_REAL_Real45,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real45.ogg
+S1_REAL_Real46,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real46.ogg
+S1_REAL_Real47,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real47.ogg
+S1_REAL_Real49,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real49.ogg
+S1_REAL_Real50,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real50.ogg
+S1_REAL_Real51,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real51.ogg
+S1_REAL_Real52,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real52.ogg
+S1_REAL_Real54,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real54.ogg
+S1_REAL_Real56,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real56.ogg
+S1_REAL_Real57,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real57.ogg
+S1_REAL_Real58,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real58.ogg
+S1_REAL_Real60,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real60.ogg
+S1_REAL_Real61,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real61.ogg
+S1_REAL_Real62,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real62.ogg
+S1_REAL_Real64,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real64.ogg
+S1_REAL_Real66,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real66.ogg
+S1_REAL_Real69,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real69.ogg
+S1_REAL_Real70,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real70.ogg
+S1_REAL_Real72,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real72.ogg
+S1_REAL_Real75,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real75.m4a
+S1_REAL_Real76,S1,0,train,E:\AudioDeepfakeProject\external_final_split\train\real\Real76.m4a
+S1_FAKE_Fake01,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake01.mp3
+S1_FAKE_Fake02,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake02.mp3
+S1_FAKE_Fake03,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake03.mp3
+S1_FAKE_Fake04,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake04.mp3
+S1_FAKE_Fake05,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake05.mp3
+S1_FAKE_Fake06,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake06.mp3
+S1_FAKE_Fake08,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake08.mp3
+S1_FAKE_Fake10,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake10.mp3
+S1_FAKE_Fake11,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake11.mp3
+S1_FAKE_Fake13,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake13.mp3
+S1_FAKE_Fake14,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake14.mp3
+S1_FAKE_Fake15,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake15.mp3
+S1_FAKE_Fake16,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake16.mp3
+S1_FAKE_Fake17,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake17.mp3
+S1_FAKE_Fake20,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake20.mp3
+S1_FAKE_Fake21,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake21.mp3
+S1_FAKE_Fake22,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake22.mp3
+S1_FAKE_Fake23,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake23.mp3
+S1_FAKE_Fake24,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake24.mp3
+S1_FAKE_Fake25,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake25.mp3
+S1_FAKE_Fake26,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake26.mp3
+S1_FAKE_Fake27,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake27.mp3
+S1_FAKE_Fake30,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake30.mp3
+S1_FAKE_Fake31,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake31.mp3
+S1_FAKE_Fake33,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake33.mp3
+S1_FAKE_Fake36,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake36.mp3
+S1_FAKE_Fake37,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake37.mp3
+S1_FAKE_Fake38,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake38.mp3
+S1_FAKE_Fake39,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake39.mp3
+S1_FAKE_Fake40,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake40.mp3
+S1_FAKE_Fake42,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake42.mp3
+S1_FAKE_Fake43,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake43.mp3
+S1_FAKE_Fake44,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake44.mp3
+S1_FAKE_Fake45,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake45.mp3
+S1_FAKE_Fake46,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake46.mp3
+S1_FAKE_Fake48,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake48.mp3
+S1_FAKE_Fake49,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake49.mp3
+S1_FAKE_Fake50,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake50.mp3
+S1_FAKE_Fake53,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake53.mp3
+S1_FAKE_Fake54,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake54.mp3
+S1_FAKE_Fake56,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake56.mp3
+S1_FAKE_Fake57,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake57.mp3
+S1_FAKE_Fake58,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake58.mp3
+S1_FAKE_Fake60,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake60.mp3
+S1_FAKE_Fake61,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake61.mp3
+S1_FAKE_Fake62,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake62.mp3
+S1_FAKE_Fake63,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake63.mp3
+S1_FAKE_Fake65,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake65.mp3
+S1_FAKE_Fake67,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake67.mp3
+S1_FAKE_Fake68,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake68.mp3
+S1_FAKE_Fake70,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake70.mp3
+S1_FAKE_Fake71,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake71.mp3
+S1_FAKE_Fake74,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake74.mp3
+S1_FAKE_Fake75,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake75.mp3
+S1_FAKE_Fake76,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake76.mp3
+S1_FAKE_Fake77,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake77.mp3
+S1_FAKE_Fake78,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake78.mp3
+S1_FAKE_Fake81,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake81.mp3
+S1_FAKE_Fake82,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake82.mp3
+S1_FAKE_Fake86,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake86.mp3
+S1_FAKE_Fake87,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake87.mp3
+S1_FAKE_Fake88,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake88.mp3
+S1_FAKE_Fake89,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake89.mp3
+S1_FAKE_Fake91,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake91.mp3
+S1_FAKE_Fake92,S1,1,train,E:\AudioDeepfakeProject\external_final_split\train\fake\Fake92.mp3
+S1_REAL_A44,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\A44.m4a
+S1_REAL_Real04,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real04.ogg
+S1_REAL_Real09,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real09.ogg
+S1_REAL_Real11,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real11.ogg
+S1_REAL_Real13,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real13.ogg
+S1_REAL_Real37,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real37.ogg
+S1_REAL_Real41,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real41.ogg
+S1_REAL_Real48,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real48.ogg
+S1_REAL_Real55,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real55.ogg
+S1_REAL_Real63,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real63.ogg
+S1_REAL_Real68,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real68.ogg
+S1_REAL_Real71,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real71.ogg
+S1_REAL_Real73,S1,0,val,E:\AudioDeepfakeProject\external_final_split\val\real\Real73.ogg
+S1_FAKE_Fake07,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake07.mp3
+S1_FAKE_Fake12,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake12.mp3
+S1_FAKE_Fake29,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake29.mp3
+S1_FAKE_Fake32,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake32.mp3
+S1_FAKE_Fake47,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake47.mp3
+S1_FAKE_Fake55,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake55.mp3
+S1_FAKE_Fake66,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake66.mp3
+S1_FAKE_Fake69,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake69.mp3
+S1_FAKE_Fake72,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake72.mp3
+S1_FAKE_Fake79,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake79.mp3
+S1_FAKE_Fake80,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake80.mp3
+S1_FAKE_Fake85,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake85.mp3
+S1_FAKE_Fake93,S1,1,val,E:\AudioDeepfakeProject\external_final_split\val\fake\Fake93.mp3
+S1_REAL_A47,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\A47.m4a
+S1_REAL_A48,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\A48.m4a
+S1_REAL_A55,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\A55.m4a
+S1_REAL_A57,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\A57.m4a
+S1_REAL_A58,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\A58.m4a
+S1_REAL_Real01,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real01.ogg
+S1_REAL_Real12,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real12.ogg
+S1_REAL_Real15,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real15.ogg
+S1_REAL_Real19,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real19.ogg
+S1_REAL_Real38,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real38.ogg
+S1_REAL_Real53,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real53.ogg
+S1_REAL_Real59,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real59.ogg
+S1_REAL_Real65,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real65.ogg
+S1_REAL_Real67,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real67.ogg
+S1_REAL_Real74,S1,0,test,E:\AudioDeepfakeProject\external_final_split\test\real\Real74.m4a
+S1_FAKE_Fake09,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake09.mp3
+S1_FAKE_Fake18,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake18.mp3
+S1_FAKE_Fake19,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake19.mp3
+S1_FAKE_Fake28,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake28.mp3
+S1_FAKE_Fake34,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake34.mp3
+S1_FAKE_Fake35,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake35.mp3
+S1_FAKE_Fake41,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake41.mp3
+S1_FAKE_Fake51,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake51.mp3
+S1_FAKE_Fake52,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake52.mp3
+S1_FAKE_Fake59,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake59.mp3
+S1_FAKE_Fake64,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake64.mp3
+S1_FAKE_Fake73,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake73.mp3
+S1_FAKE_Fake83,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake83.mp3
+S1_FAKE_Fake84,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake84.mp3
+S1_FAKE_Fake90,S1,1,test,E:\AudioDeepfakeProject\external_final_split\test\fake\Fake90.mp3
+S2_REAL_010,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 10 .m4a
+S2_REAL_004,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 4 .m4a
+S2_REAL_011,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 11.m4a
+S2_REAL_037,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 37 .m4a
+S2_REAL_026,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 26 .m4a
+S2_REAL_025,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 25 .m4a
+S2_REAL_031,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 31 .m4a
+S2_REAL_012,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 12 .m4a
+S2_REAL_005,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 5.m4a
+S2_REAL_033,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 33.m4a
+S2_REAL_022,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 22.m4a
+S2_REAL_029,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 29.m4a
+S2_REAL_024,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 24 .m4a
+S2_REAL_019,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 19.m4a
+S2_REAL_013,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 13 .m4a
+S2_REAL_035,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 35 .m4a
+S2_REAL_036,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 36.m4a
+S2_REAL_027,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 27.m4a
+S2_REAL_014,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 14 .m4a
+S2_REAL_023,S2,0,train,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 23 .m4a
+S2_REAL_021,S2,0,val,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 21.m4a
+S2_REAL_032,S2,0,val,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 32 .m4a
+S2_REAL_038,S2,0,val,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 38.m4a
+S2_REAL_030,S2,0,val,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 30 .m4a
+S2_REAL_020,S2,0,val,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 20.m4a
+S2_REAL_017,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 17 .m4a
+S2_REAL_040,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 40 .m4a
+S2_REAL_034,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 34 .m4a
+S2_REAL_003,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 3 .m4a
+S2_REAL_001,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 1.m4a
+S2_REAL_039,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 39.m4a
+S2_REAL_028,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 28 .m4a
+S2_REAL_006,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 6 .m4a
+S2_REAL_007,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 7.m4a
+S2_REAL_009,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 9 .m4a
+S2_REAL_015,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 15.m4a
+S2_REAL_016,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 16.m4a
+S2_REAL_018,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 18.m4a
+S2_REAL_002,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 2 .m4a
+S2_REAL_008,S2,0,test,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 8.m4a
+S2_FAKE_015,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 15 Fake_.mp3
+S2_FAKE_016,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 16 fake_.mp3
+S2_FAKE_014,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 14 Fake.mp3
+S2_FAKE_001,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 1 Fake_.mp3
+S2_FAKE_033,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 33 Fake_.mp3
+S2_FAKE_013,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 13 fake_.mp3
+S2_FAKE_028,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 28 Fake_.mp3
+S2_FAKE_009,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 9 Fake_.mp3
+S2_FAKE_026,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 26 Fake_.mp3
+S2_FAKE_031,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 31 Fake.mp3
+S2_FAKE_032,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 32 Fake_.mp3
+S2_FAKE_011,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 11 Fake_.mp3
+S2_FAKE_038,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 38 Fake_.mp3
+S2_FAKE_005,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 5 fake.mp3
+S2_FAKE_024,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 24 Fake_.mp3
+S2_FAKE_004,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 4 fake.mp3
+S2_FAKE_029,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 29 Fake_.mp3
+S2_FAKE_022,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 22 Fake_.mp3
+S2_FAKE_036,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 36 Fake_.mp3
+S2_FAKE_034,S2,1,train,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 34 Fake.mp3
+S2_FAKE_002,S2,1,val,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 2 Fake_.mp3
+S2_FAKE_037,S2,1,val,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\CLean 37 Fake_.mp3
+S2_FAKE_039,S2,1,val,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 39 Fake_.mp3
+S2_FAKE_007,S2,1,val,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 7 Fake.mp3
+S2_FAKE_019,S2,1,val,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 19 Fake_.mp3
+S2_FAKE_012,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 12 Fake_.mp3
+S2_FAKE_020,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 20 Fake_.mp3
+S2_FAKE_021,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 21 Fake_.mp3
+S2_FAKE_027,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 27 Fake_.mp3
+S2_FAKE_010,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 10 fake_.mp3
+S2_FAKE_018,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 18 Fake_.mp3
+S2_FAKE_006,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 6 fake_.mp3
+S2_FAKE_025,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 25 Fake_.mp3
+S2_FAKE_008,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 8 Fake_.mp3
+S2_FAKE_035,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 35 Fake_.mp3
+S2_FAKE_030,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 30 Fake_.mp3
+S2_FAKE_003,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 3 Fake_.mp3
+S2_FAKE_017,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 17 Fake_.mp3
+S2_FAKE_040,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 40 Fake.mp3
+S2_FAKE_023,S2,1,test,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 23 Fake_.mp3

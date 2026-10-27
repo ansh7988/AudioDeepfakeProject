@@ -1,0 +1,193 @@
+{
+  "purpose": "Unseen-speaker evaluation of the final E4 + GAN model on the new speaker (S2).\n\nexternal_newspeaker/ holds 40 REAL recordings of a speaker who does not occur\nin external_final, and 40 FAKE recordings of that speaker's voice made with the\nsame generator as before. None of these files was used for training, model\nselection or threshold selection. The model, loader, 2 s chunking, Mean /\nTop-3 / Top-5 aggregation and the FIXED thresholds (0.26 / 0.41 / 0.41) are\nexactly those of src/evaluate_topk_final.py. Inference only.\n\nOriginal files are never renamed or modified; manifest.csv maps each file to a\nstable ID (S2_REAL_001 ... S2_FAKE_040) taken from the number in its file name.",
+  "evaluation_type": "unseen-speaker test, inference only, fixed thresholds",
+  "checkpoint": "E:\\AudioDeepfakeProject\\checkpoints\\best_e4_gan_final_v2.pt",
+  "checkpoint_md5": "2982f7c147b8f3dcb9a9c7952995bf48",
+  "thresholds_fixed": {
+    "mean": 0.26,
+    "top3": 0.41,
+    "top5": 0.41
+  },
+  "positive_class": "FAKE (label 1)",
+  "n_real": 40,
+  "n_fake": 40,
+  "audio_profiles": {
+    "0": {
+      "codec": [
+        "aac"
+      ],
+      "sample_rate": [
+        "48000"
+      ],
+      "channels": [
+        "2"
+      ]
+    },
+    "1": {
+      "codec": [
+        "mp3"
+      ],
+      "sample_rate": [
+        "24000"
+      ],
+      "channels": [
+        "1"
+      ]
+    }
+  },
+  "metrics": {
+    "mean": {
+      "n": 80,
+      "n_real": 40,
+      "n_fake": 40,
+      "accuracy": 0.4625,
+      "precision_fake": 0.47540983606557374,
+      "recall_fake": 0.725,
+      "f1_fake": 0.5742574257425742,
+      "roc_auc_fake": 0.46125000000000005,
+      "eer": 0.5125,
+      "eer_threshold_on_this_set_informational_only": 0.38701386998097104,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          8,
+          32
+        ],
+        [
+          11,
+          29
+        ]
+      ],
+      "far_real_called_fake": 0.8,
+      "frr_fake_called_real": 0.275,
+      "bootstrap_95ci": {
+        "accuracy": [
+          0.3746875,
+          0.5625
+        ],
+        "precision_fake": [
+          0.4098360655737705,
+          0.5384615384615384
+        ],
+        "recall_fake": [
+          0.575,
+          0.85
+        ],
+        "f1_fake": [
+          0.4835164835164835,
+          0.6538461538461539
+        ],
+        "roc_auc_fake": [
+          0.326828125,
+          0.5950156249999999
+        ],
+        "eer": [
+          0.375,
+          0.625
+        ],
+        "_method": "class-stratified percentile bootstrap, n_boot=2000, seed=0"
+      }
+    },
+    "top3": {
+      "n": 80,
+      "n_real": 40,
+      "n_fake": 40,
+      "accuracy": 0.4,
+      "precision_fake": 0.43103448275862066,
+      "recall_fake": 0.625,
+      "f1_fake": 0.5102040816326531,
+      "roc_auc_fake": 0.31,
+      "eer": 0.5625,
+      "eer_threshold_on_this_set_informational_only": 0.5701210896174113,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          7,
+          33
+        ],
+        [
+          15,
+          25
+        ]
+      ],
+      "far_real_called_fake": 0.825,
+      "frr_fake_called_real": 0.375,
+      "bootstrap_95ci": {
+        "accuracy": [
+          0.3,
+          0.5
+        ],
+        "precision_fake": [
+          0.35711259079903146,
+          0.5
+        ],
+        "recall_fake": [
+          0.45,
+          0.775
+        ],
+        "f1_fake": [
+          0.4,
+          0.6019417475728155
+        ],
+        "roc_auc_fake": [
+          0.19875,
+          0.4350156249999999
+        ],
+        "eer": [
+          0.475,
+          0.7124999999999999
+        ],
+        "_method": "class-stratified percentile bootstrap, n_boot=2000, seed=0"
+      }
+    },
+    "top5": {
+      "n": 80,
+      "n_real": 40,
+      "n_fake": 40,
+      "accuracy": 0.45,
+      "precision_fake": 0.45454545454545453,
+      "recall_fake": 0.5,
+      "f1_fake": 0.47619047619047616,
+      "roc_auc_fake": 0.3925,
+      "eer": 0.5125,
+      "eer_threshold_on_this_set_informational_only": 0.4618372917175293,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          16,
+          24
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "far_real_called_fake": 0.6,
+      "frr_fake_called_real": 0.5,
+      "bootstrap_95ci": {
+        "accuracy": [
+          0.3375,
+          0.5625
+        ],
+        "precision_fake": [
+          0.3499709302325581,
+          0.5609756097560976
+        ],
+        "recall_fake": [
+          0.35,
+          0.65
+        ],
+        "f1_fake": [
+          0.35,
+          0.5934065934065934
+        ],
+        "roc_auc_fake": [
+          0.26873437499999997,
+          0.524375
+        ],
+        "eer": [
+          0.425,
+          0.6625000000000001
+        ],
+        "_method": "class-stratified percentile bootstrap, n_boot=2000, seed=0"
+      }
+    }
+  }
+}

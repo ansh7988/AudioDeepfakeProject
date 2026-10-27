@@ -1,0 +1,81 @@
+id,label,speaker_id,path,md5,codec,sample_rate,channels,bit_rate,duration_s
+S2_REAL_001,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 1.m4a,80b8dbe5b8af952a36fed8fb2764bf50,aac,48000,2,128155,12.970667
+S2_REAL_002,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 2 .m4a,bda02fff9e6bbb499fd0b3535abebad5,aac,48000,2,128174,13.333333
+S2_REAL_003,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 3 .m4a,2d364e8a10d903587f18af9102a574c3,aac,48000,2,128131,14.357333
+S2_REAL_004,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 4 .m4a,7ec1669489ba3d69bf6f8896efbe41c3,aac,48000,2,128234,9.813333
+S2_REAL_005,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 5.m4a,5c0cde7a75c8617bdac52867143a05cf,aac,48000,2,128204,14.293333
+S2_REAL_006,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 6 .m4a,94949882fa3ddc769d9ee97679181bb2,aac,48000,2,128169,11.392
+S2_REAL_007,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 7.m4a,9085b08545286c8da2dc9e29e40be38c,aac,48000,2,128273,11.776
+S2_REAL_008,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 8.m4a,1cabf9f6fe51a2f1e72f85f805e4821d,aac,48000,2,128187,13.44
+S2_REAL_009,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 9 .m4a,6bfc31db53ba07f1cdf5e7a265b67606,aac,48000,2,128219,10.090667
+S2_REAL_010,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 10 .m4a,fb4f6485d3f5160ca52395eeae40956a,aac,48000,2,127813,11.636667
+S2_REAL_011,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 11.m4a,863cafe096b134fc9537a7f306172cc9,aac,48000,2,128185,9.770667
+S2_REAL_012,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 12 .m4a,3401806c74ddbc58d65aba6393ca620c,aac,48000,2,128202,10.517333
+S2_REAL_013,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 13 .m4a,435aafede0152da6453d4cf6e93e1b67,aac,48000,2,128234,10.538667
+S2_REAL_014,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 14 .m4a,26f4cbadfe6b4da6e0a6a37220e5da00,aac,48000,2,128327,10.944
+S2_REAL_015,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 15.m4a,dabbd199437ca87d01422279a3d76f4f,aac,48000,2,128209,10.112
+S2_REAL_016,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 16.m4a,4d7dd2b216d1dce97ee96f62654b4020,aac,48000,2,128259,10.304
+S2_REAL_017,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 17 .m4a,85de20411b62c30288c57dbb4d18a713,aac,48000,2,128291,11.029333
+S2_REAL_018,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 18.m4a,8ac5a30122ee1cceaae135c11bc6dc1c,aac,48000,2,128298,10.24
+S2_REAL_019,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 19.m4a,450c7f27eb9b1c41fff28bca413421e7,aac,48000,2,128354,10.645333
+S2_REAL_020,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 20.m4a,873ba78dd9146cbd53efcfd792a0a72f,aac,48000,2,128236,10.624
+S2_REAL_021,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 21.m4a,3891674541412675efd73d381f28453d,aac,48000,2,128544,8.597333
+S2_REAL_022,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\Clean 22.m4a,ab1bff376a5c10eac5e0396c20469fd5,aac,48000,2,127819,10.978
+S2_REAL_023,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 23 .m4a,df9d193ad3fbaa539464b38adc107e66,aac,48000,2,128263,11.52
+S2_REAL_024,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 24 .m4a,fa03aa099cc47fae45a63b43e0342228,aac,48000,2,128254,11.818667
+S2_REAL_025,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 25 .m4a,3013fb492ab36a3c784d8777ba963b9f,aac,48000,2,128163,15.317333
+S2_REAL_026,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 26 .m4a,49c4b3d4379bcac3eff5a184db876ed2,aac,48000,2,128151,14.848
+S2_REAL_027,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 27.m4a,f54f2523bdb1d19af83778a75fca3598,aac,48000,2,128246,12.266667
+S2_REAL_028,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 28 .m4a,c047c42732c4e57788a366cff2322eea,aac,48000,2,128243,11.712
+S2_REAL_029,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 29.m4a,d73360fed0ddd7b8cd84a4011c8e5136,aac,48000,2,128254,11.84
+S2_REAL_030,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 30 .m4a,8d1120459b97941f2987c632b6eb09c2,aac,48000,2,128194,13.888
+S2_REAL_031,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 31 .m4a,12ee6d06955afc3ff7b7100334c1715e,aac,48000,2,128208,12.074667
+S2_REAL_032,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 32 .m4a,1461e529ef3849e0fa2c9aae457766d2,aac,48000,2,128362,11.968
+S2_REAL_033,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 33.m4a,dbff8dbd9b702ce13cd8c431e61c0936,aac,48000,2,128182,11.306667
+S2_REAL_034,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 34 .m4a,64d485664ab7fc7bdab83504a03039c9,aac,48000,2,128273,11.754667
+S2_REAL_035,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 35 .m4a,332b862c1b9380a56f84ced02a6558f3,aac,48000,2,128235,11.370667
+S2_REAL_036,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 36.m4a,9cf7c09248cac7f2dd9549b5241c6301,aac,48000,2,128183,11.562667
+S2_REAL_037,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 37 .m4a,c882a8558af4d72542e43671881409e5,aac,48000,2,128202,11.477333
+S2_REAL_038,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 38.m4a,9961bf91674d28cd10a7930cf94a252e,aac,48000,2,128166,11.541333
+S2_REAL_039,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 39.m4a,d0928e5fef10116f0fc03c3e782cbe5f,aac,48000,2,128194,11.456
+S2_REAL_040,0,S2,E:\AudioDeepfakeProject\external_newspeaker\real\Clean real(Anmol)\clean 40 .m4a,8a81d65e85ce9b7ce9a74b33500a8d8b,aac,48000,2,128220,12.736
+S2_FAKE_001,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 1 Fake_.mp3,cd0c2cbf025f5d5a53b29eb4c99fbf9d,mp3,24000,1,48000,12.36
+S2_FAKE_002,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 2 Fake_.mp3,065afe129f5d148cb491627bcb14ff99,mp3,24000,1,48000,8.52
+S2_FAKE_003,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 3 Fake_.mp3,afd106335f14da46cf3d6af2ab706a94,mp3,24000,1,48000,6.768
+S2_FAKE_004,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 4 fake.mp3,cc49785fe60ea49dc27ff8ed180d317c,mp3,24000,1,48000,8.4
+S2_FAKE_005,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 5 fake.mp3,0953117d70a61d8576bf7ba2d71c0427,mp3,24000,1,48000,8.352
+S2_FAKE_006,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 6 fake_.mp3,0354cd3827c1dbc6f1915528f2e7cdc0,mp3,24000,1,48000,8.064
+S2_FAKE_007,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 7 Fake.mp3,ceaf10a66c6a23c6211003362e0fa063,mp3,24000,1,48000,9.96
+S2_FAKE_008,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 8 Fake_.mp3,55348fcb569f92b69c01228d0357ae90,mp3,24000,1,48000,9.336
+S2_FAKE_009,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 9 Fake_.mp3,1b5d6b62a158cc6ec423b7fe3209aef6,mp3,24000,1,48000,8.808
+S2_FAKE_010,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 10 fake_.mp3,89d8f9fa85ce4b2bd307f7766d75d36e,mp3,24000,1,48000,7.752
+S2_FAKE_011,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 11 Fake_.mp3,e8bb2fc7b5f14f007e3bcb3bc426f223,mp3,24000,1,48000,6.984
+S2_FAKE_012,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 12 Fake_.mp3,74bacdbe0bad1efafa39dc6f6144439b,mp3,24000,1,48000,5.712
+S2_FAKE_013,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 13 fake_.mp3,a398ae1a94fe60e363ffafddbaef5470,mp3,24000,1,48000,7.872
+S2_FAKE_014,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 14 Fake.mp3,1647919c5c4dd5dd22f6d8d4ec9c5c82,mp3,24000,1,48000,9.288
+S2_FAKE_015,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 15 Fake_.mp3,27cf8020b86556d60db2ae6beeb327a9,mp3,24000,1,48000,7.896
+S2_FAKE_016,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 16 fake_.mp3,e5be2847ddbca27d67bddcff9dd8230c,mp3,24000,1,48000,5.04
+S2_FAKE_017,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 17 Fake_.mp3,6a7b24e5f6c6dadf0d8bbcb7b1318d8d,mp3,24000,1,48000,10.8
+S2_FAKE_018,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 18 Fake_.mp3,fb239c0109a280fef3e2381abd5e9949,mp3,24000,1,48000,9.24
+S2_FAKE_019,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 19 Fake_.mp3,8134145cbd883ff9da82002cc22e3731,mp3,24000,1,48000,10.128
+S2_FAKE_020,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 20 Fake_.mp3,848f277fe9c0c4c197df7498f71a9fb4,mp3,24000,1,48000,8.376
+S2_FAKE_021,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 21 Fake_.mp3,7e49e952d30bd242f4b54d470d443e97,mp3,24000,1,48000,5.664
+S2_FAKE_022,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 22 Fake_.mp3,80d87910d4e40521427010cc688b268b,mp3,24000,1,48000,13.104
+S2_FAKE_023,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 23 Fake_.mp3,932ffddbb93cd7d91cd9bcaf57d95cfe,mp3,24000,1,48000,9.912
+S2_FAKE_024,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 24 Fake_.mp3,c3ccb2bb0dc8a4202f2f5f24ac2b2acc,mp3,24000,1,48000,12.984
+S2_FAKE_025,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 25 Fake_.mp3,fb11a9005035513db1881aef94d8940b,mp3,24000,1,48000,13.896
+S2_FAKE_026,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 26 Fake_.mp3,a9134a6e6f3ade8b9636cff5b4bf71d1,mp3,24000,1,48000,14.232
+S2_FAKE_027,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 27 Fake_.mp3,a68908ba5a7cbea318a60f52078ad00b,mp3,24000,1,48000,15.432
+S2_FAKE_028,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 28 Fake_.mp3,9e78718116303cb50a1caae9db7ad1b3,mp3,24000,1,48000,9.936
+S2_FAKE_029,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 29 Fake_.mp3,a6815b96a0715d12ebb750bf4a63b5e9,mp3,24000,1,48000,15.144
+S2_FAKE_030,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 30 Fake_.mp3,1ffa1645da1989c772d20926251cdb15,mp3,24000,1,48000,9.528
+S2_FAKE_031,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 31 Fake.mp3,a15ab1d7b6af00881f469674c65f1475,mp3,24000,1,48000,13.368
+S2_FAKE_032,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 32 Fake_.mp3,83c661a1c70fd736fc076478662c9efc,mp3,24000,1,48000,10.464
+S2_FAKE_033,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 33 Fake_.mp3,215af87c376c418cb1a51666fe048668,mp3,24000,1,48000,12.288
+S2_FAKE_034,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 34 Fake.mp3,06883d3e8c0df93b8b524ce5de7ec9d4,mp3,24000,1,48000,9.144
+S2_FAKE_035,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 35 Fake_.mp3,da5528fae366271d8792da5dc37d4b1b,mp3,24000,1,48000,10.824
+S2_FAKE_036,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 36 Fake_.mp3,3d57dbbb1ad0518bfc8c93e53eb5c556,mp3,24000,1,48000,15.912
+S2_FAKE_037,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\CLean 37 Fake_.mp3,df160da270d4e53555378d5086e8134b,mp3,24000,1,48000,15.36
+S2_FAKE_038,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 38 Fake_.mp3,fe587c5c03fa2bf5848a9f813f4c2051,mp3,24000,1,48000,10.536
+S2_FAKE_039,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 39 Fake_.mp3,eabcba6c7f9e33a2bf223ef26b6ff2bd,mp3,24000,1,48000,9.984
+S2_FAKE_040,1,S2,E:\AudioDeepfakeProject\external_newspeaker\fake\Clean cloned (Anmol)\Clean 40 Fake.mp3,45b6d1fe94621d26996932790fc2996c,mp3,24000,1,48000,9.672
