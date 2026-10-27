@@ -1,0 +1,42 @@
+{
+  "encoder": "facebook/wav2vec2-large-xlsr-53",
+  "encoder_source": "facebook/wav2vec2-large-xlsr-53",
+  "encoder_params_millions": 315.43872,
+  "encoder_frozen": true,
+  "precision": "float16 forward pass; per-layer time mean computed in float32, stored float16",
+  "input_normalization": "Wav2Vec2FeatureExtractor (zero mean, unit variance per clip)",
+  "feature_shape_per_clip": [
+    25,
+    1024
+  ],
+  "pooling": "mean over all frames (all clips equal length, no padding)",
+  "environment": {
+    "python": "3.13.15",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.16.1",
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "splits": {
+    "train": {
+      "csv": "E:\\AudioDeepfakeProject\\results\\train.csv",
+      "csv_md5": "e62d00d55b93820af533371d2bd067d1",
+      "n": 4800,
+      "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\train.npz",
+      "seconds": 88.4
+    },
+    "val": {
+      "csv": "E:\\AudioDeepfakeProject\\results\\val.csv",
+      "csv_md5": "2c7b9fc9f0f3b360cd9805a31c5d0a59",
+      "n": 600,
+      "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\val.npz",
+      "seconds": 10.7
+    },
+    "test": {
+      "csv": "E:\\AudioDeepfakeProject\\results\\test.csv",
+      "csv_md5": "50e99e266744cf7825b43f1967a78dc9",
+      "n": 600,
+      "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\test.npz",
+      "seconds": 10.9
+    }
+  }
+}

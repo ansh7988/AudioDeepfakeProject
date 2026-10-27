@@ -1,0 +1,602 @@
+{
+  "model": "wav2vec 2.0 XLSR-53 (frozen, self-supervised pretrained) + layer-weighted MLP head trained on WaveFake train split",
+  "evaluation_type": "supervised in-domain baseline (same train/val/test split as E4)",
+  "positive_class": "FAKE (label 1); score = softmax(head logits)[:, 1]",
+  "decision_threshold": 0.5,
+  "protocol": "Train and evaluate the classification head of the frozen wav2vec 2.0 (XLSR-53) baseline.\n\nInput: per-layer mean-pooled features from src/w2v_extract_features.py.\nHead: softmax-weighted sum over the 25 hidden-state layers -> dropout ->\nLinear(1024, 256) -> ReLU -> dropout -> Linear(256, 2). Cross-entropy, label\n1 = FAKE.\n\nProtocol (test set is touched exactly once, after all choices are fixed):\n  * Feature standardisation statistics come from the train split only.\n  * Each (learning rate, seed) run trains on train and early-stops on val loss.\n  * The learning rate is chosen by the lowest mean best-val-loss over seeds.\n  * For the chosen learning rate, every seed is evaluated on test at the fixed\n    threshold 0.5; we report per-seed results and mean +/- std.\n  * The representative seed (figures, bootstrap CIs, main predictions) is the\n    one with the lowest val loss, again a val-only choice.\nRuns on CPU with fixed seeds for reproducibility.",
+  "hyperparameters": {
+    "learning_rates_searched": [
+      0.001,
+      0.0003,
+      0.0001
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hidden": 256,
+    "dropout": 0.2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "early_stopping_patience": 10
+  },
+  "selection_mean_best_val_loss_by_lr": {
+    "0.001": 0.40948461890220644,
+    "0.0003": 0.4078465163707733,
+    "0.0001": 0.4116267144680023
+  },
+  "selected_lr": 0.0003,
+  "representative_seed": 1,
+  "test_summary_over_seeds_mean_std": {
+    "accuracy": {
+      "mean": 0.747,
+      "std": 0.010096754153907312
+    },
+    "precision_fake": {
+      "mean": 0.7279588224911844,
+      "std": 0.014368083127901015
+    },
+    "recall_fake": {
+      "mean": 0.79,
+      "std": 0.034237730973623585
+    },
+    "f1_fake": {
+      "mean": 0.7572141054844952,
+      "std": 0.013214417653075884
+    },
+    "roc_auc_fake": {
+      "mean": 0.8723644444444444,
+      "std": 0.004793123932993696
+    },
+    "eer": {
+      "mean": 0.2526666666666667,
+      "std": 0.006302556800396351
+    }
+  },
+  "representative_seed_test": {
+    "n": 600,
+    "n_real": 300,
+    "n_fake": 300,
+    "accuracy": 0.7416666666666667,
+    "precision_fake": 0.7408637873754153,
+    "recall_fake": 0.7433333333333333,
+    "f1_fake": 0.7420965058236273,
+    "roc_auc_fake": 0.8745777777777777,
+    "eer": 0.25833333333333336,
+    "eer_threshold_on_this_set_informational_only": 0.5006024837493896,
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        222,
+        78
+      ],
+      [
+        77,
+        223
+      ]
+    ]
+  },
+  "representative_seed_bootstrap_95ci": {
+    "accuracy": [
+      0.7033333333333334,
+      0.775
+    ],
+    "precision_fake": [
+      0.7003175895765472,
+      0.7804074653922215
+    ],
+    "recall_fake": [
+      0.6933333333333334,
+      0.7933333333333333
+    ],
+    "f1_fake": [
+      0.7028771168908989,
+      0.7770491803278688
+    ],
+    "roc_auc_fake": [
+      0.8459772222222222,
+      0.8987502777777776
+    ],
+    "eer": [
+      0.21666666666666667,
+      0.29000000000000004
+    ],
+    "_method": "class-stratified percentile bootstrap, n_boot=2000, seed=0"
+  },
+  "representative_seed_per_condition": {
+    "balanced": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.8,
+      "precision_fake": 0.8061224489795918,
+      "recall_fake": 0.79,
+      "f1_fake": 0.797979797979798,
+      "roc_auc_fake": 0.8949,
+      "eer": 0.19999999999999998,
+      "eer_threshold_on_this_set_informational_only": 0.4891272485256195,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          81,
+          19
+        ],
+        [
+          21,
+          79
+        ]
+      ]
+    },
+    "bg_dominant": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.45,
+      "precision_fake": 0.45,
+      "recall_fake": 0.45,
+      "f1_fake": 0.45,
+      "roc_auc_fake": 0.4849,
+      "eer": 0.55,
+      "eer_threshold_on_this_set_informational_only": 0.5006024837493896,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          45,
+          55
+        ],
+        [
+          55,
+          45
+        ]
+      ]
+    },
+    "voice_dominant": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.975,
+      "precision_fake": 0.9611650485436893,
+      "recall_fake": 0.99,
+      "f1_fake": 0.9753694581280788,
+      "roc_auc_fake": 0.9947,
+      "eer": 0.02500000000000001,
+      "eer_threshold_on_this_set_informational_only": 0.6562104821205139,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          96,
+          4
+        ],
+        [
+          1,
+          99
+        ]
+      ]
+    }
+  },
+  "per_seed": {
+    "0": {
+      "best_epoch": 10,
+      "best_val_loss": 0.4137089252471924,
+      "val": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7483333333333333,
+        "precision_fake": 0.7237237237237237,
+        "recall_fake": 0.8033333333333333,
+        "f1_fake": 0.7614533965244866,
+        "roc_auc_fake": 0.8757,
+        "eer": 0.24333333333333332,
+        "eer_threshold_on_this_set_informational_only": 0.522546648979187,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            208,
+            92
+          ],
+          [
+            59,
+            241
+          ]
+        ]
+      },
+      "test": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.765,
+        "precision_fake": 0.7416413373860182,
+        "recall_fake": 0.8133333333333334,
+        "f1_fake": 0.7758346581875993,
+        "roc_auc_fake": 0.8794777777777778,
+        "eer": 0.24333333333333332,
+        "eer_threshold_on_this_set_informational_only": 0.5220751762390137,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            215,
+            85
+          ],
+          [
+            56,
+            244
+          ]
+        ]
+      },
+      "layer_weights": [
+        0.036490000784397125,
+        0.040869999676942825,
+        0.042649999260902405,
+        0.04328000172972679,
+        0.04357000067830086,
+        0.04546000063419342,
+        0.04405000060796738,
+        0.04326999932527542,
+        0.04219000041484833,
+        0.041110001504421234,
+        0.03994999825954437,
+        0.0392800010740757,
+        0.03976000100374222,
+        0.04114000126719475,
+        0.040389999747276306,
+        0.03945999965071678,
+        0.03954000025987625,
+        0.039159998297691345,
+        0.0398700013756752,
+        0.038509998470544815,
+        0.03891000151634216,
+        0.038350000977516174,
+        0.0342399999499321,
+        0.0342399999499321,
+        0.0342399999499321
+      ]
+    },
+    "1": {
+      "best_epoch": 14,
+      "best_val_loss": 0.399156779050827,
+      "val": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7683333333333333,
+        "precision_fake": 0.7571884984025559,
+        "recall_fake": 0.79,
+        "f1_fake": 0.7732463295269169,
+        "roc_auc_fake": 0.8843000000000001,
+        "eer": 0.2333333333333333,
+        "eer_threshold_on_this_set_informational_only": 0.508586049079895,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            224,
+            76
+          ],
+          [
+            63,
+            237
+          ]
+        ]
+      },
+      "test": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7416666666666667,
+        "precision_fake": 0.7408637873754153,
+        "recall_fake": 0.7433333333333333,
+        "f1_fake": 0.7420965058236273,
+        "roc_auc_fake": 0.8745777777777777,
+        "eer": 0.25833333333333336,
+        "eer_threshold_on_this_set_informational_only": 0.5006024837493896,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            222,
+            78
+          ],
+          [
+            77,
+            223
+          ]
+        ]
+      },
+      "layer_weights": [
+        0.036660000681877136,
+        0.04131999984383583,
+        0.043800000101327896,
+        0.04448999837040901,
+        0.0442500002682209,
+        0.04659000039100647,
+        0.04413999989628792,
+        0.04377000033855438,
+        0.04197999835014343,
+        0.04131000116467476,
+        0.04025999829173088,
+        0.03937000036239624,
+        0.04069000110030174,
+        0.041669998317956924,
+        0.04064000025391579,
+        0.03919000178575516,
+        0.03922000154852867,
+        0.039239998906850815,
+        0.04049000144004822,
+        0.03801000118255615,
+        0.0384799987077713,
+        0.03815999999642372,
+        0.03209000080823898,
+        0.03209000080823898,
+        0.032099999487400055
+      ]
+    },
+    "2": {
+      "best_epoch": 14,
+      "best_val_loss": 0.4032087028026581,
+      "val": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.75,
+        "precision_fake": 0.7435064935064936,
+        "recall_fake": 0.7633333333333333,
+        "f1_fake": 0.7532894736842105,
+        "roc_auc_fake": 0.8749666666666668,
+        "eer": 0.24333333333333335,
+        "eer_threshold_on_this_set_informational_only": 0.5047036409378052,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            221,
+            79
+          ],
+          [
+            71,
+            229
+          ]
+        ]
+      },
+      "test": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7416666666666667,
+        "precision_fake": 0.731629392971246,
+        "recall_fake": 0.7633333333333333,
+        "f1_fake": 0.7471451876019576,
+        "roc_auc_fake": 0.8684222222222222,
+        "eer": 0.25333333333333335,
+        "eer_threshold_on_this_set_informational_only": 0.5188022255897522,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            216,
+            84
+          ],
+          [
+            71,
+            229
+          ]
+        ]
+      },
+      "layer_weights": [
+        0.03637000173330307,
+        0.04112999886274338,
+        0.04391000047326088,
+        0.04430999979376793,
+        0.04478999972343445,
+        0.04690999910235405,
+        0.04566999897360802,
+        0.0451899990439415,
+        0.04253000020980835,
+        0.04149999842047691,
+        0.04002999886870384,
+        0.03919000178575516,
+        0.04010000079870224,
+        0.04100000113248825,
+        0.0400799997150898,
+        0.03884999826550484,
+        0.03847000002861023,
+        0.03824000060558319,
+        0.039500001817941666,
+        0.03759000077843666,
+        0.038989998400211334,
+        0.038839999586343765,
+        0.032269999384880066,
+        0.032269999384880066,
+        0.032269999384880066
+      ]
+    },
+    "3": {
+      "best_epoch": 14,
+      "best_val_loss": 0.41245096921920776,
+      "val": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7516666666666667,
+        "precision_fake": 0.7188405797101449,
+        "recall_fake": 0.8266666666666667,
+        "f1_fake": 0.7689922480620155,
+        "roc_auc_fake": 0.8708777777777779,
+        "eer": 0.2533333333333333,
+        "eer_threshold_on_this_set_informational_only": 0.5401957631111145,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            203,
+            97
+          ],
+          [
+            52,
+            248
+          ]
+        ]
+      },
+      "test": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7433333333333333,
+        "precision_fake": 0.7134502923976608,
+        "recall_fake": 0.8133333333333334,
+        "f1_fake": 0.7601246105919003,
+        "roc_auc_fake": 0.8678888888888889,
+        "eer": 0.2583333333333333,
+        "eer_threshold_on_this_set_informational_only": 0.5436199307441711,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            202,
+            98
+          ],
+          [
+            56,
+            244
+          ]
+        ]
+      },
+      "layer_weights": [
+        0.03590000048279762,
+        0.04129000008106232,
+        0.0437299981713295,
+        0.044199999421834946,
+        0.04394000023603439,
+        0.045779999345541,
+        0.045079998672008514,
+        0.04388999938964844,
+        0.041519999504089355,
+        0.04097000136971474,
+        0.040070001035928726,
+        0.03945999965071678,
+        0.04027000069618225,
+        0.04171999916434288,
+        0.040470000356435776,
+        0.039000000804662704,
+        0.039000000804662704,
+        0.03912999853491783,
+        0.04049000144004822,
+        0.03813999891281128,
+        0.03919000178575516,
+        0.038759998977184296,
+        0.032660000026226044,
+        0.032660000026226044,
+        0.032660000026226044
+      ]
+    },
+    "4": {
+      "best_epoch": 10,
+      "best_val_loss": 0.4107072055339813,
+      "val": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.74,
+        "precision_fake": 0.711764705882353,
+        "recall_fake": 0.8066666666666666,
+        "f1_fake": 0.75625,
+        "roc_auc_fake": 0.8725222222222222,
+        "eer": 0.24500000000000002,
+        "eer_threshold_on_this_set_informational_only": 0.5316838026046753,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            202,
+            98
+          ],
+          [
+            58,
+            242
+          ]
+        ]
+      },
+      "test": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7433333333333333,
+        "precision_fake": 0.7122093023255814,
+        "recall_fake": 0.8166666666666667,
+        "f1_fake": 0.7608695652173914,
+        "roc_auc_fake": 0.8714555555555555,
+        "eer": 0.25,
+        "eer_threshold_on_this_set_informational_only": 0.5343883633613586,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            201,
+            99
+          ],
+          [
+            55,
+            245
+          ]
+        ]
+      },
+      "layer_weights": [
+        0.037390001118183136,
+        0.04092000052332878,
+        0.04247000068426132,
+        0.04324999824166298,
+        0.04326999932527542,
+        0.04493999853730202,
+        0.04334999993443489,
+        0.04326999932527542,
+        0.041349999606609344,
+        0.04106000065803528,
+        0.03984000161290169,
+        0.03937999904155731,
+        0.03996000066399574,
+        0.04069000110030174,
+        0.04041999951004982,
+        0.03954999893903732,
+        0.03954999893903732,
+        0.03931000083684921,
+        0.04064000025391579,
+        0.03928999975323677,
+        0.038989998400211334,
+        0.038839999586343765,
+        0.03407999873161316,
+        0.03407999873161316,
+        0.03407999873161316
+      ]
+    }
+  },
+  "feature_extraction_meta": {
+    "encoder": "facebook/wav2vec2-large-xlsr-53",
+    "encoder_source": "facebook/wav2vec2-large-xlsr-53",
+    "encoder_params_millions": 315.43872,
+    "encoder_frozen": true,
+    "precision": "float16 forward pass; per-layer time mean computed in float32, stored float16",
+    "input_normalization": "Wav2Vec2FeatureExtractor (zero mean, unit variance per clip)",
+    "feature_shape_per_clip": [
+      25,
+      1024
+    ],
+    "pooling": "mean over all frames (all clips equal length, no padding)",
+    "environment": {
+      "python": "3.13.15",
+      "torch": "2.6.0+cu124",
+      "transformers": "5.16.1",
+      "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+    },
+    "splits": {
+      "train": {
+        "csv": "E:\\AudioDeepfakeProject\\results\\train.csv",
+        "csv_md5": "e62d00d55b93820af533371d2bd067d1",
+        "n": 4800,
+        "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\train.npz",
+        "seconds": 88.4
+      },
+      "val": {
+        "csv": "E:\\AudioDeepfakeProject\\results\\val.csv",
+        "csv_md5": "2c7b9fc9f0f3b360cd9805a31c5d0a59",
+        "n": 600,
+        "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\val.npz",
+        "seconds": 10.7
+      },
+      "test": {
+        "csv": "E:\\AudioDeepfakeProject\\results\\test.csv",
+        "csv_md5": "50e99e266744cf7825b43f1967a78dc9",
+        "n": 600,
+        "features_file": "E:\\AudioDeepfakeProject\\results\\wav2vec2_xlsr53_frozen\\features\\test.npz",
+        "seconds": 10.9
+      }
+    }
+  },
+  "environment": {
+    "python": "3.13.15",
+    "torch": "2.6.0+cu124",
+    "head_training_device": "cpu"
+  }
+}

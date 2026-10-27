@@ -1,0 +1,47 @@
+lr=0.001 seed=0: best val loss 0.4043 at epoch 10
+lr=0.001 seed=1: best val loss 0.4170 at epoch 14
+lr=0.001 seed=2: best val loss 0.4052 at epoch 10
+lr=0.001 seed=3: best val loss 0.4136 at epoch 9
+lr=0.001 seed=4: best val loss 0.4073 at epoch 8
+lr=0.0003 seed=0: best val loss 0.4137 at epoch 10
+lr=0.0003 seed=1: best val loss 0.3992 at epoch 14
+lr=0.0003 seed=2: best val loss 0.4032 at epoch 14
+lr=0.0003 seed=3: best val loss 0.4125 at epoch 14
+lr=0.0003 seed=4: best val loss 0.4107 at epoch 10
+lr=0.0001 seed=0: best val loss 0.4130 at epoch 34
+lr=0.0001 seed=1: best val loss 0.4088 at epoch 28
+lr=0.0001 seed=2: best val loss 0.4114 at epoch 25
+lr=0.0001 seed=3: best val loss 0.4146 at epoch 28
+lr=0.0001 seed=4: best val loss 0.4104 at epoch 35
+selected lr=0.0003 (val), representative seed=1 (val)
+{
+  "selected_lr": 0.0003,
+  "representative_seed": 1,
+  "summary": {
+    "accuracy": {
+      "mean": 0.747,
+      "std": 0.010096754153907312
+    },
+    "precision_fake": {
+      "mean": 0.7279588224911844,
+      "std": 0.014368083127901015
+    },
+    "recall_fake": {
+      "mean": 0.79,
+      "std": 0.034237730973623585
+    },
+    "f1_fake": {
+      "mean": 0.7572141054844952,
+      "std": 0.013214417653075884
+    },
+    "roc_auc_fake": {
+      "mean": 0.8723644444444444,
+      "std": 0.004793123932993696
+    },
+    "eer": {
+      "mean": 0.2526666666666667,
+      "std": 0.006302556800396351
+    }
+  }
+}
+representative test: {"accuracy": 0.7416666666666667, "precision_fake": 0.7408637873754153, "recall_fake": 0.7433333333333333, "f1_fake": 0.7420965058236273, "roc_auc_fake": 0.8745777777777777, "eer": 0.25833333333333336, "confusion_matrix_rows_true_cols_pred": [[222, 78], [77, 223]]}

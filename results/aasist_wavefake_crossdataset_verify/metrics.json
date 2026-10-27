@@ -1,0 +1,143 @@
+{
+  "model": "AASIST (official clovaai checkpoint, trained on ASVspoof2019 LA)",
+  "evaluation_type": "pretrained cross-dataset evaluation; no training, tuning or threshold selection on WaveFake data",
+  "positive_class": "FAKE (label 1); score = P(FAKE) = softmax(logits)[:, 0]",
+  "decision_threshold": 0.5,
+  "test_csv": "E:\\AudioDeepfakeProject\\results\\test.csv",
+  "test_csv_md5": "50e99e266744cf7825b43f1967a78dc9",
+  "checkpoint": "E:\\AudioDeepfakeProject\\AASIST\\AASIST.pth",
+  "checkpoint_md5": "40ebc8a542c4effce39770c22396ff84",
+  "config": "E:\\AudioDeepfakeProject\\aasist_official\\config\\AASIST.conf",
+  "preprocessing": "mono, 16000 Hz, 2 s clips tiled to 64600 samples (official AASIST pad), no resampling",
+  "seed": 1234,
+  "overall": {
+    "n": 600,
+    "n_real": 300,
+    "n_fake": 300,
+    "accuracy": 0.49166666666666664,
+    "precision_fake": 0.4940047961630695,
+    "recall_fake": 0.6866666666666666,
+    "f1_fake": 0.5746164574616457,
+    "roc_auc_fake": 0.4974888888888889,
+    "eer": 0.5016666666666667,
+    "eer_threshold_on_this_set_informational_only": 0.9567127823829651,
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        89,
+        211
+      ],
+      [
+        94,
+        206
+      ]
+    ]
+  },
+  "bootstrap_95ci": {
+    "accuracy": [
+      0.455,
+      0.5266666666666666
+    ],
+    "precision_fake": [
+      0.46733607504836533,
+      0.5193807857304132
+    ],
+    "recall_fake": [
+      0.63,
+      0.7367499999999996
+    ],
+    "f1_fake": [
+      0.5394515822223654,
+      0.6066481994459834
+    ],
+    "roc_auc_fake": [
+      0.45123444444444444,
+      0.5434983333333333
+    ],
+    "eer": [
+      0.45999999999999996,
+      0.5383333333333333
+    ],
+    "_method": "class-stratified percentile bootstrap, n_boot=2000, seed=0"
+  },
+  "per_condition": {
+    "balanced": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.475,
+      "precision_fake": 0.4074074074074074,
+      "recall_fake": 0.11,
+      "f1_fake": 0.1732283464566929,
+      "roc_auc_fake": 0.45430000000000004,
+      "eer": 0.545,
+      "eer_threshold_on_this_set_informational_only": 0.220187246799469,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          84,
+          16
+        ],
+        [
+          89,
+          11
+        ]
+      ]
+    },
+    "bg_dominant": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.5,
+      "precision_fake": 0.5,
+      "recall_fake": 0.98,
+      "f1_fake": 0.6621621621621622,
+      "roc_auc_fake": 0.5091,
+      "eer": 0.49,
+      "eer_threshold_on_this_set_informational_only": 0.9648752212524414,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          2,
+          98
+        ],
+        [
+          2,
+          98
+        ]
+      ]
+    },
+    "voice_dominant": {
+      "n": 200,
+      "n_real": 100,
+      "n_fake": 100,
+      "accuracy": 0.5,
+      "precision_fake": 0.5,
+      "recall_fake": 0.97,
+      "f1_fake": 0.6598639455782312,
+      "roc_auc_fake": 0.5124000000000001,
+      "eer": 0.53,
+      "eer_threshold_on_this_set_informational_only": 0.9987902045249939,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          3,
+          97
+        ],
+        [
+          3,
+          97
+        ]
+      ]
+    }
+  },
+  "comparison_with_previous_run": {
+    "previous_predictions": "E:\\AudioDeepfakeProject\\results\\aasist_wavefake_crossdataset\\predictions.csv",
+    "available": true,
+    "same_record_order": true,
+    "max_abs_diff_p_fake": 1.1102230246251565e-16,
+    "mean_abs_diff_p_fake": 3.948013790888716e-17,
+    "n_prediction_disagreements": 0
+  },
+  "environment": {
+    "python": "3.13.15",
+    "torch": "2.6.0+cu124",
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  }
+}
