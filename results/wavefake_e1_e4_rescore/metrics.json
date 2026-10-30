@@ -1,0 +1,205 @@
+{
+  "protocol": "Re-score the preliminary E1-E4 models on the WaveFake val and test splits.\n\nThe original scripts (evaluate_raw.py, evaluate_fusion.py, evaluate_e3.py,\nevaluate_e4.py) chose the decision threshold by maximising F1 on the TEST set.\nHere the same rule (max F1 over 0.10..0.90, step 0.01) is applied to the\nVALIDATION set and the resulting threshold is frozen before the test set is\nscored. ROC-AUC is threshold-free and therefore unaffected. Inference only.\n\nOutput: results/wavefake_e1_e4_rescore/{val,test}_scores.csv and metrics.json",
+  "models": {
+    "E1": {
+      "name": "Raw-waveform 1D CNN",
+      "checkpoint": "best_raw_cnn.pt",
+      "threshold_from_validation": 0.45,
+      "test_at_validation_threshold": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7233333333333334,
+        "precision_fake": 0.6515837104072398,
+        "recall_fake": 0.96,
+        "f1_fake": 0.7762803234501348,
+        "roc_auc_fake": 0.8471333333333333,
+        "eer": 0.27,
+        "eer_threshold_on_this_set_informational_only": 0.49669167399406433,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            146,
+            154
+          ],
+          [
+            12,
+            288
+          ]
+        ]
+      },
+      "threshold_tuned_on_test_as_in_original_scripts": 0.47,
+      "test_at_test_tuned_threshold_NOT_FOR_REPORTING": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7316666666666667,
+        "precision_fake": 0.6612529002320185,
+        "recall_fake": 0.95,
+        "f1_fake": 0.7797537619699042,
+        "roc_auc_fake": 0.8471333333333333,
+        "eer": 0.27,
+        "eer_threshold_on_this_set_informational_only": 0.49669167399406433,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            154,
+            146
+          ],
+          [
+            15,
+            285
+          ]
+        ]
+      }
+    },
+    "E2": {
+      "name": "Raw + log-Mel fusion CNN",
+      "checkpoint": "best_fusion_cnn.pt",
+      "threshold_from_validation": 0.43,
+      "test_at_validation_threshold": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.6733333333333333,
+        "precision_fake": 0.6069958847736625,
+        "recall_fake": 0.9833333333333333,
+        "f1_fake": 0.7506361323155216,
+        "roc_auc_fake": 0.8031555555555556,
+        "eer": 0.30666666666666664,
+        "eer_threshold_on_this_set_informational_only": 0.6294286251068115,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            109,
+            191
+          ],
+          [
+            5,
+            295
+          ]
+        ]
+      },
+      "threshold_tuned_on_test_as_in_original_scripts": 0.45,
+      "test_at_test_tuned_threshold_NOT_FOR_REPORTING": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.6783333333333333,
+        "precision_fake": 0.6112266112266113,
+        "recall_fake": 0.98,
+        "f1_fake": 0.7528809218950064,
+        "roc_auc_fake": 0.8031555555555556,
+        "eer": 0.30666666666666664,
+        "eer_threshold_on_this_set_informational_only": 0.6294286251068115,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            113,
+            187
+          ],
+          [
+            6,
+            294
+          ]
+        ]
+      }
+    },
+    "E3": {
+      "name": "Raw CNN + BiGRU + attention",
+      "checkpoint": "best_e3.pt",
+      "threshold_from_validation": 0.5,
+      "test_at_validation_threshold": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7166666666666667,
+        "precision_fake": 0.6438053097345132,
+        "recall_fake": 0.97,
+        "f1_fake": 0.773936170212766,
+        "roc_auc_fake": 0.8313888888888888,
+        "eer": 0.2733333333333333,
+        "eer_threshold_on_this_set_informational_only": 0.5606627464294434,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            139,
+            161
+          ],
+          [
+            9,
+            291
+          ]
+        ]
+      },
+      "threshold_tuned_on_test_as_in_original_scripts": 0.49,
+      "test_at_test_tuned_threshold_NOT_FOR_REPORTING": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7166666666666667,
+        "precision_fake": 0.6438053097345132,
+        "recall_fake": 0.97,
+        "f1_fake": 0.773936170212766,
+        "roc_auc_fake": 0.8313888888888888,
+        "eer": 0.2733333333333333,
+        "eer_threshold_on_this_set_informational_only": 0.5606627464294434,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            139,
+            161
+          ],
+          [
+            9,
+            291
+          ]
+        ]
+      }
+    },
+    "E4": {
+      "name": "Multi-scale raw CNN",
+      "checkpoint": "best_e4.pt",
+      "threshold_from_validation": 0.44,
+      "test_at_validation_threshold": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7766666666666666,
+        "precision_fake": 0.7085427135678392,
+        "recall_fake": 0.94,
+        "f1_fake": 0.8080229226361032,
+        "roc_auc_fake": 0.8858555555555555,
+        "eer": 0.24,
+        "eer_threshold_on_this_set_informational_only": 0.5550270676612854,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            184,
+            116
+          ],
+          [
+            18,
+            282
+          ]
+        ]
+      },
+      "threshold_tuned_on_test_as_in_original_scripts": 0.42,
+      "test_at_test_tuned_threshold_NOT_FOR_REPORTING": {
+        "n": 600,
+        "n_real": 300,
+        "n_fake": 300,
+        "accuracy": 0.7783333333333333,
+        "precision_fake": 0.707196029776675,
+        "recall_fake": 0.95,
+        "f1_fake": 0.8108108108108109,
+        "roc_auc_fake": 0.8858555555555555,
+        "eer": 0.24,
+        "eer_threshold_on_this_set_informational_only": 0.5550270676612854,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            182,
+            118
+          ],
+          [
+            15,
+            285
+          ]
+        ]
+      }
+    }
+  }
+}

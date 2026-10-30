@@ -1,0 +1,4 @@
+E1 thr(val)=0.45 acc=0.7233 prec=0.6516 rec=0.9600 f1=0.7763 auc=0.8471 | test-tuned thr=0.47
+E2 thr(val)=0.43 acc=0.6733 prec=0.6070 rec=0.9833 f1=0.7506 auc=0.8032 | test-tuned thr=0.45
+E3 thr(val)=0.50 acc=0.7167 prec=0.6438 rec=0.9700 f1=0.7739 auc=0.8314 | test-tuned thr=0.49
+E4 thr(val)=0.44 acc=0.7767 prec=0.7085 rec=0.9400 f1=0.8080 auc=0.8859 | test-tuned thr=0.42
