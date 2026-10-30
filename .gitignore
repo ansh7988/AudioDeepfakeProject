@@ -103,3 +103,7 @@ results/wav2vec2_xlsr53_frozen/features/*.npz
 
 # Unpublished paper drafts (kept local, not shared in the repo)
 paper/
+
+# Paper-related figures and scripts (kept local only)
+paper_figures/
+src/make_paper_figures.py
