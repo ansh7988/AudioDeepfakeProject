@@ -100,3 +100,6 @@ dist/
 # Local virtual environment and large cached features
 voice-deepfake/
 results/wav2vec2_xlsr53_frozen/features/*.npz
+
+# Unpublished paper drafts (kept local, not shared in the repo)
+paper/
